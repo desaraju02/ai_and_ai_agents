@@ -11,6 +11,8 @@ dependencies = [
     "beautifulsoup4>=4.15.0",
     "crewai>=1.6.1",
     "crewai-tools>=1.6.1",
+    "ddgs>=9.16.1",
+    "duckduckgo-search>=8.1.1",
     "fastapi>=0.168.3",
     "gradio>=6.34.0",
     "httpx>=0.29.0",
@@ -28,6 +30,7 @@ dependencies = [
     "python-dotenv>=1.2.4",
     "requests>=2.34.2",
     "rich>=15.0.0",
+    "tavily-python>=0.8.5",
     "tenacity>=9.2.1",
     "uvicorn>=0.58.0",
 ]

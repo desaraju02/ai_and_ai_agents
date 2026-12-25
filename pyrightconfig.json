@@ -2,7 +2,42 @@
   "venvPath": ".",
   "venv": ".venv",
   "pythonVersion": "3.13",
-  "extraPaths": [
-    "src/ai_agents/project_1_research_assistant"
+  "executionEnvironments": [
+    {
+      "root": "src/ai_agents/project_1_research_assistant",
+      "extraPaths": ["src/ai_agents/project_1_research_assistant"]
+    },
+    {
+      "root": "src/ai_agents/project_2_email_generator",
+      "extraPaths": ["src/ai_agents/project_2_email_generator/app"]
+    },
+    {
+      "root": "src/ai_agents/project_3_ai_chatbot",
+      "extraPaths": ["src/ai_agents/project_3_ai_chatbot/app"]
+    },
+    {
+      "root": "src/ai_agents/project_4_AI_SQL_Agent",
+      "extraPaths": ["src/ai_agents/project_4_AI_SQL_Agent"]
+    },
+    {
+      "root": "src/ai_agents/project_4.1_Web_search_agent",
+      "extraPaths": ["src/ai_agents/project_4.1_Web_search_agent"]
+    },
+    {
+      "root": "src/ai_agents/project_4.2_Multi_step_task_agent",
+      "extraPaths": ["src/ai_agents/project_4.2_Multi_step_task_agent"]
+    },
+    {
+      "root": "src/ai_agents/project_5_1_research_copilot_openai_sdk",
+      "extraPaths": ["src/ai_agents/project_5_1_research_copilot_openai_sdk"]
+    },
+    {
+      "root": "src/ai_agents/project_5_2_Meeting_Notes_openai_sdk",
+      "extraPaths": ["src/ai_agents/project_5_2_Meeting_Notes_openai_sdk"]
+    },
+    {
+      "root": "src/ai_agents/project_5_3_Customer_Agent_openai_sdk",
+      "extraPaths": ["src/ai_agents/project_5_3_Customer_Agent_openai_sdk"]
+    }
   ]
 }
