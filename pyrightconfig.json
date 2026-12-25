@@ -50,6 +50,14 @@
     {
       "root": "src/ai_agents/project_6_3_hiring_team_crewai_sdk",
       "extraPaths": ["src/ai_agents/project_6_3_hiring_team_crewai_sdk"]
+    },
+    {
+      "root": "src/ai_agents/project_7_1_customer_support_workflow_langgraph",
+      "extraPaths": ["src/ai_agents/project_7_1_customer_support_workflow_langgraph"]
+    },
+    {
+      "root": "src/ai_agents/project_7_2_HIL_approval_workflow_langgraph",
+      "extraPaths": ["src/ai_agents/project_7_2_HIL_approval_workflow_langgraph"]
     }
   ]
 }
