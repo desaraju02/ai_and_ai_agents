@@ -58,6 +58,16 @@
     {
       "root": "src/ai_agents/project_7_2_HIL_approval_workflow_langgraph",
       "extraPaths": ["src/ai_agents/project_7_2_HIL_approval_workflow_langgraph"]
+    },
+    {
+      "root": "src/ai_agents/project_8_1_Code_review_autogen_sdk",
+      "extraPaths": ["src/ai_agents/project_8_1_Code_review_autogen_sdk"]
+    },
+    {
+      "root": "src/ai_agents/project_8_2_Problem_solving_autogen_sdk",
+      "extraPaths": ["src/ai_agents/project_8_2_Problem_solving_autogen_sdk"]
     }
+
+    
   ]
 }

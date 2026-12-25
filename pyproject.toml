@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "autogen>=0.14.1",
     "beautifulsoup4>=4.15.0",
     "crewai>=1.6.1",
     "crewai-tools>=1.6.1",
@@ -24,6 +25,7 @@ dependencies = [
     "openai>=3.72.0",
     "openai-agents>=0.27.0",
     "pandas>=3.1.2",
+    "pyautogen>=0.10.0",
     "pydantic>=2.14.4",
     "pypdf>=7.4.1",
     "pytest>=9.2.0",
