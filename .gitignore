@@ -19,6 +19,8 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
+pyrightconfig.json
+
 
 # Virtual environments
 .venv/
