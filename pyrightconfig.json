@@ -38,6 +38,18 @@
     {
       "root": "src/ai_agents/project_5_3_Customer_Agent_openai_sdk",
       "extraPaths": ["src/ai_agents/project_5_3_Customer_Agent_openai_sdk"]
+    },
+    {
+      "root": "src/ai_agents/project_6_1_sw_team_crewai_sdk",
+      "extraPaths": ["src/ai_agents/project_6_1_sw_team_crewai_sdk"]
+    },
+    {
+      "root": "src/ai_agents/project_6_2_product_launch_crewai_sdk",
+      "extraPaths": ["src/ai_agents/project_6_2_product_launch_crewai_sdk"]
+    },
+    {
+      "root": "src/ai_agents/project_6_3_hiring_team_crewai_sdk",
+      "extraPaths": ["src/ai_agents/project_6_3_hiring_team_crewai_sdk"]
     }
   ]
 }
