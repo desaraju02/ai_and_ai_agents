@@ -66,8 +66,14 @@
     {
       "root": "src/ai_agents/project_8_2_Problem_solving_autogen_sdk",
       "extraPaths": ["src/ai_agents/project_8_2_Problem_solving_autogen_sdk"]
+    },
+    {
+      "root": "src/ai_agents/project_9_1_internal_data_assistant_mcp",
+      "extraPaths": ["src/ai_agents/project_9_1_internal_data_assistant_mcp"]
+    },
+    {
+      "root": "src/ai_agents/project_9_2_kb_agent_mcp",
+      "extraPaths": ["src/ai_agents/project_9_2_kb_agent_mcp"]
     }
-
-    
   ]
 }
