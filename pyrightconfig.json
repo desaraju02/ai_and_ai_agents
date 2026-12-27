@@ -74,6 +74,10 @@
     {
       "root": "src/ai_agents/project_9_2_kb_agent_mcp",
       "extraPaths": ["src/ai_agents/project_9_2_kb_agent_mcp"]
+    },
+    {
+      "root": "src/ai_agents/project_9_3_trading_simulation_mcp",
+      "extraPaths": ["src/ai_agents/project_9_3_trading_simulation_mcp"]
     }
   ]
 }
